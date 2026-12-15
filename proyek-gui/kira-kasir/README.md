@@ -1,6 +1,7 @@
 # KIRA POS
 
 Aplikasi kasir desktop offline untuk toko ritel dan usaha kecil. KIRA POS mengelola produk, stok, transaksi, pembayaran, barcode, dan laporan penjualan dalam satu aplikasi.
+<img width="1920" height="1020" alt="Screenshot 2026-12-15 164623" src="https://github.com/user-attachments/assets/a7454afa-8a43-4940-b938-dfdeb654b2e0" />
 
 ## Fitur
 
