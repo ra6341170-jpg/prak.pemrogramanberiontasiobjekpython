@@ -3,6 +3,7 @@
 **SELEKTA** adalah aplikasi desktop Sistem Pendukung Keputusan (SPK) untuk membantu menganalisis dan membandingkan prioritas calon penerima bantuan sosial menggunakan metode **SAW** dan **TOPSIS**. Aplikasi dibuat dengan Python, CustomTkinter, SQLite, dan Matplotlib.
 
 > Aplikasi ini ditujukan untuk pembelajaran dan demonstrasi. Kriteria, bobot, data, dan hasilnya perlu divalidasi sebelum digunakan dalam proses resmi.
+<img width="1920" height="1020" alt="Screenshot 2026-12-15 164444" src="https://github.com/user-attachments/assets/c5885a61-4240-492c-b089-38f73c7ef890" />
 
 ## Fitur
 
