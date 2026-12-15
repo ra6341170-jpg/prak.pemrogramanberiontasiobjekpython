@@ -1,4 +1,5 @@
 # Mediskes - Sistem Farmasi & Obat Klinik
+<img width="1920" height="1020" alt="Screenshot 2026-12-15 170028" src="https://github.com/user-attachments/assets/80f3c9df-5a6f-4e0c-9a3c-52a0024eb749" />
 
 ## Menjalankan
 Butuh Python 3.10 atau lebih baru.
