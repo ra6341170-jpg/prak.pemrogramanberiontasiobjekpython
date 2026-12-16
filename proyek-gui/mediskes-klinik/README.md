@@ -1,6 +1,7 @@
 # MEDISKES
 
 Sistem Farmasi dan Obat Klinik berbasis Python, Tkinter, dan SQLite.
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/3cce0a33-91ad-4510-91cc-717140e9e8ef" />
 
 ## Fitur Utama
 
