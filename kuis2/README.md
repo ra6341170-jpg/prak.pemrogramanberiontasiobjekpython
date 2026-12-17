@@ -1,6 +1,7 @@
 # Gramedia - Toko Buku Online
 
 Aplikasi desktop toko buku dan produk Gramedia sederhana, dibuat dengan Python, CustomTkinter, dan SQLite. Aplikasi menyediakan katalog produk, keranjang belanja, checkout, serta akun pengguna.
+<img width="1920" height="1020" alt="Screenshot 2026-12-16 235820" src="https://github.com/user-attachments/assets/f3290a29-70b3-40df-b8a0-2fe114911ffd" />
 
 ## Fitur
 
